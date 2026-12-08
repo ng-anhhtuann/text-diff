@@ -2,7 +2,7 @@
 
 A text comparison tool in a single HTML file. No dependencies, no build step — just open it in a browser.
 
-**[Live Demo](https://ng-anhhtuann.github.io/text-diff/compare.html)**
+**[Live Demo](https://ng-anhhtuann.github.io/text-diff/index.html)**
 
 ## Features
 
